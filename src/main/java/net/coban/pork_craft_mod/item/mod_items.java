@@ -14,7 +14,7 @@ public class mod_items {
     public static final RegistryObject<Item> ITEM = ITEMS.register("shaurma",
             ()-> new Item(new Item.Properties()));
 
-    //уроды
+    //уроды dd
 
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);
